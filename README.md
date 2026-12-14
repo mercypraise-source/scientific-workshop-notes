@@ -6,4 +6,4 @@ Structured study notes, experimental workflow considerations, and troubleshootin
 
 ## Contents
 - [`proteintech-immunofluorescence-workshop.md`](./proteintech-immunofluorescence-workshop.md) — Comprehensive notes on immunofluorescence (IF) staining workflows, fixation/antigen retrieval, antibody selection, labeling strategies, controls, and troubleshooting (Proteintech Workshop).
-- [`proteintech-antibody-validation-workshop.md`](./proteintech-antibody-validation-workshop.md ) - Study notes on antibody reproducibility, the IWGAV Five Pillars of Antibody Validation, NCI ACL fit-for-purpose case studies, and a practical reagent selection checklist (Proteintech Workshop).
+- [`proteintech-antibody-validation-workshop.md`](./proteintech-antibody-validation-workshop.md ) — Study notes on antibody reproducibility, the IWGAV Five Pillars of Antibody Validation, NCI ACL fit-for-purpose case studies, and a practical reagent selection checklist (Proteintech Workshop).
