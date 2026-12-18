@@ -1,6 +1,6 @@
 # Immunofluorescence (IF) Workshop Notes (Proteintech)
 
-*Study notes from the Proteintech Immunofluorescence Workshop webinar covering experimental design, sample preparation, antibody selection, multiplexing strategies, controls, and troubleshooting.*
+*Study notes from the Proteintech Immunofluorescence Workshop webinar presented by **Poppy Nathan, PhD** (Scientific Liaison, Proteintech), covering experimental design, sample preparation, antibody selection, multiplexing strategies, controls, and troubleshooting.*
 
 ---
 
